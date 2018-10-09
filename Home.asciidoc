@@ -9,3 +9,5 @@ python manage.py startapp polls
 mklink /D <linkname> <path/to/dir> # to make symbolic links to directories
 
 python manage.py runserver 0.0.0.0:80 # to run django dev server with specified ip:port
+
+python manage.py shell # to run interactive shell with loaded app,setting and variables
