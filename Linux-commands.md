@@ -1,0 +1,1 @@
+ls | wc -l # get number of files in current location
